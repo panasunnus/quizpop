@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5b21b6" />
+      <stop offset="100%" stop-color="#2e1065" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <!-- 4 playful geometric corner tiles -->
+  <rect x="64" y="64" width="176" height="176" rx="32" fill="#e21b3c" />
+  <polygon points="152,102 204,194 100,194" fill="#ffffff" />
+  <rect x="272" y="64" width="176" height="176" rx="32" fill="#1368ce" />
+  <polygon points="360,102 410,152 360,202 310,152" fill="#ffffff" />
+  <rect x="64" y="272" width="176" height="176" rx="32" fill="#d89e00" />
+  <circle cx="152" cy="360" r="46" fill="#ffffff" />
+  <rect x="272" y="272" width="176" height="176" rx="32" fill="#26890c" />
+  <rect x="316" y="316" width="88" height="88" rx="12" fill="#ffffff" />
+</svg>
