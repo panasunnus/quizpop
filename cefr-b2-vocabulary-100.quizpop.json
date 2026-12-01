@@ -1,0 +1,2911 @@
+{
+  "schema": "quizpop-v1",
+  "exportedAt": "2026-12-01T14:27:48.815Z",
+  "quiz": {
+    "title": "CEFR B2 Vocabulary Mastery (100 Questions)",
+    "description": "100 ข้อคำศัพท์ภาษาอังกฤษมาตรฐาน CEFR ระดับ B2 (Upper-Intermediate) ครอบคลุมบริบทในประโยค คำเหมือน คำตรงข้าม และ Phrasal Verbs",
+    "coverColor": "#0284c7",
+    "questions": [
+      {
+        "id": "b2-q1",
+        "type": "quiz",
+        "text": "The manager was _____ to approve the risky budget without seeing more data.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "eager",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "reluctant",
+            "isCorrect": true
+          },
+          {
+            "id": "c3",
+            "text": "delighted",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "qualified",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q2",
+        "type": "quiz",
+        "text": "After reviewing the costs, the engineers decided the solar project was economically _____.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "fragile",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "feasible",
+            "isCorrect": true
+          },
+          {
+            "id": "c3",
+            "text": "hostile",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "obsolete",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q3",
+        "type": "quiz",
+        "text": "The new training program led to a _____ improvement in customer satisfaction.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "trivial",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "substantial",
+            "isCorrect": true
+          },
+          {
+            "id": "c3",
+            "text": "vague",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "scarce",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q4",
+        "type": "quiz",
+        "text": "Because the contract wording was _____, both companies interpreted it differently.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "transparent",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "vivid",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "identical",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "ambiguous",
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "id": "b2-q5",
+        "type": "quiz",
+        "text": "Without regular maintenance, the historic building will rapidly _____.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "flourish",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "deteriorate",
+            "isCorrect": true
+          },
+          {
+            "id": "c3",
+            "text": "cooperate",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "accumulate",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q6",
+        "type": "quiz",
+        "text": "Adding visual examples can greatly _____ students’ understanding of complex topics.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "deprive",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "hinder",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "enhance",
+            "isCorrect": true
+          },
+          {
+            "id": "c4",
+            "text": "postpone",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q7",
+        "type": "quiz",
+        "text": "The airline offered free hotel vouchers to _____ passengers for the six-hour delay.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "convince",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "confront",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "confiscate",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "compensate",
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "id": "b2-q8",
+        "type": "quiz",
+        "text": "The committee agreed to _____ more funds to rural hospitals this year.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "imitate",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "hesitate",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "evacuate",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "allocate",
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "id": "b2-q9",
+        "type": "quiz",
+        "text": "It will take several months to fully _____ the new privacy policy across all branches.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "exaggerate",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "contradict",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "implement",
+            "isCorrect": true
+          },
+          {
+            "id": "c4",
+            "text": "interrupt",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q10",
+        "type": "quiz",
+        "text": "With rapid automation, some changes in the job market seem almost _____.",
+        "timeLimit": 20,
+        "pointsMultiplier": 2,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "optional",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "inevitable",
+            "isCorrect": true
+          },
+          {
+            "id": "c3",
+            "text": "arbitrary",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "suspicious",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q11",
+        "type": "quiz",
+        "text": "Spreading unverified rumors can seriously _____ trust within a team.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "cultivate",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "preserve",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "clarify",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "undermine",
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "id": "b2-q12",
+        "type": "quiz",
+        "text": "Farmers are looking for ways to _____ crop yields during longer dry seasons.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "abolish",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "neglect",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "sustain",
+            "isCorrect": true
+          },
+          {
+            "id": "c4",
+            "text": "deceive",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q13",
+        "type": "quiz",
+        "text": "Event organizers did not _____ such heavy traffic on a Sunday morning.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "assemble",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "anticipate",
+            "isCorrect": true
+          },
+          {
+            "id": "c3",
+            "text": "persuade",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "resign",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q14",
+        "type": "quiz",
+        "text": "She is a _____ designer who feels equally comfortable with print and digital media.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "stubborn",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "clumsy",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "versatile",
+            "isCorrect": true
+          },
+          {
+            "id": "c4",
+            "text": "monotonous",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q15",
+        "type": "quiz",
+        "text": "Local cafés began to _____ once the pedestrian-only street opened.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "collapse",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "vanish",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "forbid",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "thrive",
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "id": "b2-q16",
+        "type": "quiz",
+        "text": "Nothing could _____ their enthusiasm after winning the national championship.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "provoke",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "endorse",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "magnify",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "diminish",
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "id": "b2-q17",
+        "type": "quiz",
+        "text": "The report failed to _____ the hard work of the volunteer medical staff.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "exceed",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "acknowledge",
+            "isCorrect": true
+          },
+          {
+            "id": "c3",
+            "text": "disguise",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "prohibit",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q18",
+        "type": "quiz",
+        "text": "Sharing confidential passwords online could _____ the entire company network.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "stabilize",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "verify",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "jeopardize",
+            "isCorrect": true
+          },
+          {
+            "id": "c4",
+            "text": "reconcile",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q19",
+        "type": "quiz",
+        "text": "Despite being nervous, he delivered a clear and _____ presentation.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "reckless",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "coherent",
+            "isCorrect": true
+          },
+          {
+            "id": "c3",
+            "text": "awkward",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "peculiar",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q20",
+        "type": "quiz",
+        "text": "Reading that biography had a _____ impact on how she viewed leadership.",
+        "timeLimit": 20,
+        "pointsMultiplier": 2,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "shallow",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "profound",
+            "isCorrect": true
+          },
+          {
+            "id": "c3",
+            "text": "modest",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "relieved",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q21",
+        "type": "quiz",
+        "text": "Judges must remain _____ and base their decisions strictly on evidence.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "prejudiced",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "impartial",
+            "isCorrect": true
+          },
+          {
+            "id": "c3",
+            "text": "impulsive",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "hostile",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q22",
+        "type": "quiz",
+        "text": "Different cultures often _____ silence during a conversation in very different ways.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "conceal",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "manufacture",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "violate",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "perceive",
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "id": "b2-q23",
+        "type": "quiz",
+        "text": "Auditors were hired to _____ every financial transaction from the past two years.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "overlook",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "scrutinize",
+            "isCorrect": true
+          },
+          {
+            "id": "c3",
+            "text": "speculate",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "postpone",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q24",
+        "type": "quiz",
+        "text": "Even after several setbacks, the startup remained remarkably _____ and adapted quickly.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "vulnerable",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "resilient",
+            "isCorrect": true
+          },
+          {
+            "id": "c3",
+            "text": "indifferent",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "cautious",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q25",
+        "type": "quiz",
+        "text": "The detective found his alibi quite _____, especially after checking the CCTV footage.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "absurd",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "plausible",
+            "isCorrect": true
+          },
+          {
+            "id": "c3",
+            "text": "hazardous",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "excessive",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q26",
+        "type": "quiz",
+        "text": "Warm ginger tea helped _____ her sore throat before the evening speech.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "aggravate",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "complicate",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "alleviate",
+            "isCorrect": true
+          },
+          {
+            "id": "c4",
+            "text": "prolong",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q27",
+        "type": "quiz",
+        "text": "Open feedback sessions help _____ a culture of creativity and mutual respect.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "foster",
+            "isCorrect": true
+          },
+          {
+            "id": "c2",
+            "text": "suppress",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "isolate",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "condemn",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q28",
+        "type": "quiz",
+        "text": "Smartphones have made standalone MP3 players largely _____ for most consumers.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "indispensable",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "obsolete",
+            "isCorrect": true
+          },
+          {
+            "id": "c3",
+            "text": "contemporary",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "prominent",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q29",
+        "type": "quiz",
+        "text": "Remote work has become increasingly _____ in the technology sector.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "rare",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "confidential",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "prevalent",
+            "isCorrect": true
+          },
+          {
+            "id": "c4",
+            "text": "reluctant",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q30",
+        "type": "quiz",
+        "text": "A sudden drop in interest rates can _____ a wave of home buying.",
+        "timeLimit": 20,
+        "pointsMultiplier": 2,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "trigger",
+            "isCorrect": true
+          },
+          {
+            "id": "c2",
+            "text": "restrain",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "withhold",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "postpone",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q31",
+        "type": "quiz",
+        "text": "Both sides had to _____ on working hours in order to reach a final agreement.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "compete",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "boast",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "hesitate",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "compromise",
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "id": "b2-q32",
+        "type": "quiz",
+        "text": "The museum confirmed that the newly discovered painting is a _____ 17th-century work.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "counterfeit",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "dubious",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "temporary",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "genuine",
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "id": "b2-q33",
+        "type": "quiz",
+        "text": "We didn’t plan the road trip in advance; it was a completely _____ decision.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "deliberate",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "spontaneous",
+            "isCorrect": true
+          },
+          {
+            "id": "c3",
+            "text": "mandatory",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "tedious",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q34",
+        "type": "quiz",
+        "text": "The novel gives a _____ description of life in a bustling coastal port.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "dull",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "faint",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "ambiguous",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "vivid",
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "id": "b2-q35",
+        "type": "quiz",
+        "text": "Effective communication is _____ for resolving conflicts before they escalate.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "optional",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "trivial",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "irrelevant",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "crucial",
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "id": "b2-q36",
+        "type": "quiz",
+        "text": "The factory was fined for failing to _____ with environmental safety standards.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "comply",
+            "isCorrect": true
+          },
+          {
+            "id": "c2",
+            "text": "interfere",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "boast",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "emerge",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q37",
+        "type": "quiz",
+        "text": "She managed to _____ her fear of public speaking through months of practice.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "surrender",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "provoke",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "overcome",
+            "isCorrect": true
+          },
+          {
+            "id": "c4",
+            "text": "neglect",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q38",
+        "type": "quiz",
+        "text": "The city plans to _____ the old warehouse into a modern community library.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "abandon",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "split",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "convert",
+            "isCorrect": true
+          },
+          {
+            "id": "c4",
+            "text": "restrict",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q39",
+        "type": "quiz",
+        "text": "There is a growing _____ among scientists that urgent climate action is required.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "dilemma",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "rumor",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "consensus",
+            "isCorrect": true
+          },
+          {
+            "id": "c4",
+            "text": "burden",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q40",
+        "type": "quiz",
+        "text": "Before signing the lease, make sure you understand every _____ in the document.",
+        "timeLimit": 20,
+        "pointsMultiplier": 2,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "gesture",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "symptom",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "headline",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "clause",
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "id": "b2-q41",
+        "type": "quiz",
+        "text": "Which word is closest in meaning to \"abundant\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "scarce",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "fragile",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "moderate",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "plentiful",
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "id": "b2-q42",
+        "type": "quiz",
+        "text": "Which word is closest in meaning to \"reluctant\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "enthusiastic",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "unwilling",
+            "isCorrect": true
+          },
+          {
+            "id": "c3",
+            "text": "confident",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "grateful",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q43",
+        "type": "quiz",
+        "text": "Which word is closest in meaning to \"deteriorate\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "worsen",
+            "isCorrect": true
+          },
+          {
+            "id": "c2",
+            "text": "recover",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "expand",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "celebrate",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q44",
+        "type": "quiz",
+        "text": "Which word is closest in meaning to \"crucial\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "essential",
+            "isCorrect": true
+          },
+          {
+            "id": "c2",
+            "text": "minor",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "doubtful",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "ordinary",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q45",
+        "type": "quiz",
+        "text": "Which word is closest in meaning to \"obsolete\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "efficient",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "affordable",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "outdated",
+            "isCorrect": true
+          },
+          {
+            "id": "c4",
+            "text": "reliable",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q46",
+        "type": "quiz",
+        "text": "Which word is closest in meaning to \"plausible\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "impossible",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "dangerous",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "believable",
+            "isCorrect": true
+          },
+          {
+            "id": "c4",
+            "text": "careless",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q47",
+        "type": "quiz",
+        "text": "Which word is closest in meaning to \"scrutinize\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "ignore completely",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "guess quickly",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "examine closely",
+            "isCorrect": true
+          },
+          {
+            "id": "c4",
+            "text": "delay briefly",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q48",
+        "type": "quiz",
+        "text": "Which word is closest in meaning to \"alleviate\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "intensify",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "invent",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "ease",
+            "isCorrect": true
+          },
+          {
+            "id": "c4",
+            "text": "reject",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q49",
+        "type": "quiz",
+        "text": "Which word is closest in meaning to \"impartial\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "selfish",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "unbiased",
+            "isCorrect": true
+          },
+          {
+            "id": "c3",
+            "text": "emotional",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "uncertain",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q50",
+        "type": "quiz",
+        "text": "Which word is closest in meaning to \"foster\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 2,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "prohibit",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "encourage",
+            "isCorrect": true
+          },
+          {
+            "id": "c3",
+            "text": "destroy",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "confuse",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q51",
+        "type": "quiz",
+        "text": "Which word is closest in meaning to \"diminish\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "multiply",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "preserve",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "display",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "decrease",
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "id": "b2-q52",
+        "type": "quiz",
+        "text": "Which word is closest in meaning to \"anticipate\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "expect",
+            "isCorrect": true
+          },
+          {
+            "id": "c2",
+            "text": "regret",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "forget",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "refuse",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q53",
+        "type": "quiz",
+        "text": "Which word is closest in meaning to \"arbitrary\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "random",
+            "isCorrect": true
+          },
+          {
+            "id": "c2",
+            "text": "systematic",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "justified",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "predictable",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q54",
+        "type": "quiz",
+        "text": "Which word is closest in meaning to \"coherent\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "logical",
+            "isCorrect": true
+          },
+          {
+            "id": "c2",
+            "text": "messy",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "silent",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "repetitive",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q55",
+        "type": "quiz",
+        "text": "Which word is closest in meaning to \"scarce\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "common",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "generous",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "huge",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "rare",
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "id": "b2-q56",
+        "type": "quiz",
+        "text": "Which word is closest in meaning to \"undermine\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "strengthen",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "weaken",
+            "isCorrect": true
+          },
+          {
+            "id": "c3",
+            "text": "repair",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "decorate",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q57",
+        "type": "quiz",
+        "text": "Which word is closest in meaning to \"thrive\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "struggle",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "decline",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "flourish",
+            "isCorrect": true
+          },
+          {
+            "id": "c4",
+            "text": "hesitate",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q58",
+        "type": "quiz",
+        "text": "Which word is closest in meaning to \"ambiguous\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "precise",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "obvious",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "unclear",
+            "isCorrect": true
+          },
+          {
+            "id": "c4",
+            "text": "brief",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q59",
+        "type": "quiz",
+        "text": "Which word is closest in meaning to \"acknowledge\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "admit",
+            "isCorrect": true
+          },
+          {
+            "id": "c2",
+            "text": "deny",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "hide",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "avoid",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q60",
+        "type": "quiz",
+        "text": "Which word is closest in meaning to \"prominent\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 2,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "invisible",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "temporary",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "well-known",
+            "isCorrect": true
+          },
+          {
+            "id": "c4",
+            "text": "ordinary",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q61",
+        "type": "quiz",
+        "text": "Which word is closest in meaning to \"tedious\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "exciting and fast",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "short and simple",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "creative and bold",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "boring and repetitive",
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "id": "b2-q62",
+        "type": "quiz",
+        "text": "Which word is closest in meaning to \"mandatory\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "required",
+            "isCorrect": true
+          },
+          {
+            "id": "c2",
+            "text": "voluntary",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "forbidden",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "flexible",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q63",
+        "type": "quiz",
+        "text": "Which word is closest in meaning to \"hazardous\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "harmless",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "dangerous",
+            "isCorrect": true
+          },
+          {
+            "id": "c3",
+            "text": "convenient",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "valuable",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q64",
+        "type": "quiz",
+        "text": "Which word is closest in meaning to \"simultaneously\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "one after another",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "once in a while",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "without warning",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "at the same time",
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "id": "b2-q65",
+        "type": "quiz",
+        "text": "Which word is closest in meaning to \"consequently\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "on the contrary",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "in addition",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "as a result",
+            "isCorrect": true
+          },
+          {
+            "id": "c4",
+            "text": "for instance",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q66",
+        "type": "quiz",
+        "text": "Which word is the OPPOSITE of \"temporary\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "brief",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "instant",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "permanent",
+            "isCorrect": true
+          },
+          {
+            "id": "c4",
+            "text": "seasonal",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q67",
+        "type": "quiz",
+        "text": "Which word is the OPPOSITE of \"optimistic\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "cheerful",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "pessimistic",
+            "isCorrect": true
+          },
+          {
+            "id": "c3",
+            "text": "ambitious",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "confident",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q68",
+        "type": "quiz",
+        "text": "Which word is the OPPOSITE of \"rigid\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "strict",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "flexible",
+            "isCorrect": true
+          },
+          {
+            "id": "c3",
+            "text": "solid",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "stubborn",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q69",
+        "type": "quiz",
+        "text": "Which word is the OPPOSITE of \"deliberate\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "accidental",
+            "isCorrect": true
+          },
+          {
+            "id": "c2",
+            "text": "intentional",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "careful",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "planned",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q70",
+        "type": "quiz",
+        "text": "Which word is the OPPOSITE of \"superficial\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 2,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "shallow",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "external",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "thorough",
+            "isCorrect": true
+          },
+          {
+            "id": "c4",
+            "text": "surface-level",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q71",
+        "type": "quiz",
+        "text": "Which word is the OPPOSITE of \"expand\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "shrink",
+            "isCorrect": true
+          },
+          {
+            "id": "c2",
+            "text": "enlarge",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "stretch",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "extend",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q72",
+        "type": "quiz",
+        "text": "Which word is the OPPOSITE of \"artificial\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "synthetic",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "fake",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "manufactured",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "genuine",
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "id": "b2-q73",
+        "type": "quiz",
+        "text": "Which word is the OPPOSITE of \"subtle\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "delicate",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "slight",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "gentle",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "obvious",
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "id": "b2-q74",
+        "type": "quiz",
+        "text": "Which word is the OPPOSITE of \"fragile\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "brittle",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "delicate",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "sturdy",
+            "isCorrect": true
+          },
+          {
+            "id": "c4",
+            "text": "breakable",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q75",
+        "type": "quiz",
+        "text": "Which word is the OPPOSITE of \"compulsory\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "optional",
+            "isCorrect": true
+          },
+          {
+            "id": "c2",
+            "text": "obligatory",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "required",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "enforced",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q76",
+        "type": "quiz",
+        "text": "Which word is the OPPOSITE of \"conceal\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "disguise",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "bury",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "suppress",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "reveal",
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "id": "b2-q77",
+        "type": "quiz",
+        "text": "Which word is the OPPOSITE of \"boost\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "promote",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "elevate",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "hinder",
+            "isCorrect": true
+          },
+          {
+            "id": "c4",
+            "text": "accelerate",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q78",
+        "type": "quiz",
+        "text": "Which word is the OPPOSITE of \"chaotic\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "orderly",
+            "isCorrect": true
+          },
+          {
+            "id": "c2",
+            "text": "hectic",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "messy",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "turbulent",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q79",
+        "type": "quiz",
+        "text": "Which word is the OPPOSITE of \"generous\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "charitable",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "kind",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "helpful",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "stingy",
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "id": "b2-q80",
+        "type": "quiz",
+        "text": "Which word is the OPPOSITE of \"modest\"?",
+        "timeLimit": 20,
+        "pointsMultiplier": 2,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "arrogant",
+            "isCorrect": true
+          },
+          {
+            "id": "c2",
+            "text": "humble",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "polite",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "shy",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q81",
+        "type": "quiz",
+        "text": "Due to the storm, the outdoor concert had to be _____ until next Friday.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "put on",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "put off",
+            "isCorrect": true
+          },
+          {
+            "id": "c3",
+            "text": "put up with",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "put out",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q82",
+        "type": "quiz",
+        "text": "Our marketing team needs to _____ a fresh campaign idea before Monday.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "come across",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "come down with",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "come up with",
+            "isCorrect": true
+          },
+          {
+            "id": "c4",
+            "text": "come apart",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q83",
+        "type": "quiz",
+        "text": "Scientists will _____ a series of experiments to test the new battery.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "carry on",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "carry out",
+            "isCorrect": true
+          },
+          {
+            "id": "c3",
+            "text": "carry away",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "carry over",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q84",
+        "type": "quiz",
+        "text": "She decided to _____ the job offer because the commute was two hours each way.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "turn down",
+            "isCorrect": true
+          },
+          {
+            "id": "c2",
+            "text": "turn up",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "turn into",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "turn over",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q85",
+        "type": "quiz",
+        "text": "Many young athletes _____ her as a role model for discipline and fairness.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "look up to",
+            "isCorrect": true
+          },
+          {
+            "id": "c2",
+            "text": "look down on",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "look forward to",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "look out for",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q86",
+        "type": "quiz",
+        "text": "Using simple diagrams helped the speaker _____ her main point clearly.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "get across",
+            "isCorrect": true
+          },
+          {
+            "id": "c2",
+            "text": "get over",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "get away with",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "get along",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q87",
+        "type": "quiz",
+        "text": "They had to _____ the flight because of heavy fog at the airport.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "call on",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "call up",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "call in",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "call off",
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "id": "b2-q88",
+        "type": "quiz",
+        "text": "We will _____ printer paper soon unless someone orders another box today.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "run out of",
+            "isCorrect": true
+          },
+          {
+            "id": "c2",
+            "text": "run into",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "run over",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "run away from",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q89",
+        "type": "quiz",
+        "text": "The new law is expected to _____ significant improvements in air quality.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "bring up",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "bring back",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "bring down",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "bring about",
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "id": "b2-q90",
+        "type": "quiz",
+        "text": "It can be challenging to _____ stress when several deadlines fall on the same week.",
+        "timeLimit": 20,
+        "pointsMultiplier": 2,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "keep away",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "break into",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "cope with",
+            "isCorrect": true
+          },
+          {
+            "id": "c4",
+            "text": "give away",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q91",
+        "type": "quiz",
+        "text": "Her creative portfolio helped her _____ from hundreds of other applicants.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "stand out",
+            "isCorrect": true
+          },
+          {
+            "id": "c2",
+            "text": "stand by",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "stand for",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "stand down",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q92",
+        "type": "quiz",
+        "text": "It took the technicians an hour to _____ what was causing the network error.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "figure out",
+            "isCorrect": true
+          },
+          {
+            "id": "c2",
+            "text": "hand out",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "drop out",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "leave out",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q93",
+        "type": "quiz",
+        "text": "Everyone says Liam _____ his mother—they share the exact same sense of humor.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "takes over",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "takes off",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "takes up",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "takes after",
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "id": "b2-q94",
+        "type": "quiz",
+        "text": "Our bus _____ halfway up the mountain, so we waited for a replacement.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "broke down",
+            "isCorrect": true
+          },
+          {
+            "id": "c2",
+            "text": "broke up",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "broke out",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "broke in",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q95",
+        "type": "quiz",
+        "text": "Doctors advise patients to _____ sugary drinks to improve long-term health.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "cut down on",
+            "isCorrect": true
+          },
+          {
+            "id": "c2",
+            "text": "look up to",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "put up with",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "make up for",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q96",
+        "type": "quiz",
+        "text": "After missing three lectures, Maya stayed late at the library to _____ the class.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "catch up with",
+            "isCorrect": true
+          },
+          {
+            "id": "c2",
+            "text": "put off",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "show off",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "fall out with",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q97",
+        "type": "quiz",
+        "text": "Although the hike was exhausting, they refused to _____ before reaching the summit.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "give away",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "give out",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "give off",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "give in",
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "id": "b2-q98",
+        "type": "quiz",
+        "text": "Software developers must constantly learn new tools to _____ industry trends.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "do away with",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "get rid of",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "keep up with",
+            "isCorrect": true
+          },
+          {
+            "id": "c4",
+            "text": "look back on",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q99",
+        "type": "quiz",
+        "text": "They plan to _____ a non-profit organization that teaches coding to teenagers.",
+        "timeLimit": 20,
+        "pointsMultiplier": 1,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "set off",
+            "isCorrect": false
+          },
+          {
+            "id": "c2",
+            "text": "set up",
+            "isCorrect": true
+          },
+          {
+            "id": "c3",
+            "text": "set back",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "set aside",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "b2-q100",
+        "type": "quiz",
+        "text": "He worked extra hours on Saturday to _____ the time he missed earlier in the week.",
+        "timeLimit": 20,
+        "pointsMultiplier": 2,
+        "choices": [
+          {
+            "id": "c1",
+            "text": "make up for",
+            "isCorrect": true
+          },
+          {
+            "id": "c2",
+            "text": "look forward to",
+            "isCorrect": false
+          },
+          {
+            "id": "c3",
+            "text": "get away with",
+            "isCorrect": false
+          },
+          {
+            "id": "c4",
+            "text": "run out of",
+            "isCorrect": false
+          }
+        ]
+      }
+    ]
+  }
+}

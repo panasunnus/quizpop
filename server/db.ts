@@ -48,6 +48,7 @@ export function initDb(): void {
     );
   `);
   seedSampleQuizzes();
+  ensureBundledQuizzes();
 }
 
 export function listQuizzes(): Quiz[] {
@@ -291,5 +292,27 @@ export function seedSampleQuizzes(): void {
 
   for (const sample of samples) {
     createQuiz(sample);
+  }
+}
+
+function ensureBundledQuizzes(): void {
+  const bundledPath = path.resolve(process.cwd(), 'cefr-b2-vocabulary-100.quizpop.json');
+  if (!fs.existsSync(bundledPath)) return;
+
+  try {
+    const raw = JSON.parse(fs.readFileSync(bundledPath, 'utf8')) as { quiz?: QuizInput };
+    const quiz = raw?.quiz;
+    if (!quiz || !quiz.title || !Array.isArray(quiz.questions) || quiz.questions.length === 0) {
+      return;
+    }
+
+    const existing = db.prepare('SELECT id FROM quizzes WHERE title = ?').get(quiz.title.trim()) as
+      | { id: string }
+      | undefined;
+    if (!existing) {
+      createQuiz(quiz);
+    }
+  } catch (err) {
+    console.warn('Could not load bundled quiz:', err);
   }
 }
