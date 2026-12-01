@@ -10,6 +10,7 @@ import {
   Sparkles,
   ArrowRight,
   HelpCircle,
+  User,
 } from 'lucide-react';
 import type { Quiz } from '@shared/types';
 import { useLanguage } from '../i18n/LanguageContext';
@@ -227,14 +228,25 @@ export const HomePage: React.FC = () => {
                   </p>
 
                   <div className="mt-5 flex flex-col gap-2.5">
-                    <button
-                      type="button"
-                      onClick={() => navigate(`/host/${quiz.id}`)}
-                      className="btn-3d flex w-full items-center justify-center gap-2 rounded-2xl bg-[#26890c] py-3 text-base font-extrabold text-white shadow-[0_4px_0_#165506] hover:bg-[#2fa310] cursor-pointer"
-                    >
-                      <Play className="h-4 w-4 fill-current" />
-                      <span>{t('playHostBtn')}</span>
-                    </button>
+                    <div className="grid grid-cols-2 gap-2">
+                      <button
+                        type="button"
+                        onClick={() => navigate(`/host/${quiz.id}`)}
+                        className="btn-3d flex w-full items-center justify-center gap-1.5 rounded-2xl bg-[#26890c] py-3 px-2 text-sm font-extrabold text-white shadow-[0_4px_0_#165506] hover:bg-[#2fa310] cursor-pointer"
+                      >
+                        <Play className="h-4 w-4 shrink-0 fill-current" />
+                        <span className="truncate">{t('playHostBtn')}</span>
+                      </button>
+
+                      <button
+                        type="button"
+                        onClick={() => navigate(`/solo/${quiz.id}`)}
+                        className="btn-3d flex w-full items-center justify-center gap-1.5 rounded-2xl bg-[#46178f] py-3 px-2 text-sm font-extrabold text-white shadow-[0_4px_0_#2a0a5e] hover:bg-[#571fb0] cursor-pointer"
+                      >
+                        <User className="h-4 w-4 shrink-0" />
+                        <span className="truncate">{t('playSoloBtn')}</span>
+                      </button>
+                    </div>
 
                     <div className="grid grid-cols-3 gap-2">
                       <button

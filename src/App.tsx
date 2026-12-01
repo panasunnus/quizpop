@@ -6,6 +6,7 @@ import { HomePage } from './pages/HomePage';
 import { CreatorPage } from './pages/CreatorPage';
 import { HostGamePage } from './pages/HostGamePage';
 import { JoinGamePage } from './pages/JoinGamePage';
+import { SoloGamePage } from './pages/SoloGamePage';
 
 export const App: React.FC = () => {
   return (
@@ -18,6 +19,7 @@ export const App: React.FC = () => {
             <Route path="/create" element={<CreatorPage />} />
             <Route path="/edit/:id" element={<CreatorPage />} />
             <Route path="/host/:quizId" element={<HostGamePage />} />
+            <Route path="/solo/:quizId" element={<SoloGamePage />} />
             <Route path="/join" element={<JoinGamePage />} />
           </Routes>
         </div>
